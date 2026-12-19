@@ -1,0 +1,20 @@
+Setting up [LPIPS] perceptual loss: trunk [alex], v[0.1], spatial [off]
+/root/miniconda3/lib/python3.12/site-packages/torchvision/models/_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+/root/miniconda3/lib/python3.12/site-packages/torchvision/models/_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+Loading model from: /root/miniconda3/lib/python3.12/site-packages/lpips/weights/v0.1/alex.pth
+LOL-v1             | Gamma           | N= 15 | PSNR=12.2599 | SSIM=0.5595 | LPIPS=0.341087
+LOL-v1             | CLAHE           | N= 15 | PSNR=9.1323 | SSIM=0.3617 | LPIPS=0.502899
+LOL-v1             | Multinex        | N= 15 | PSNR=23.1909 | SSIM=0.8420 | LPIPS=0.124679
+LOL-v1             | Multinex-Nano   | N= 15 | PSNR=19.4165 | SSIM=0.7418 | LPIPS=0.276688
+LOL-v2-real        | Gamma           | N=100 | PSNR=15.6798 | SSIM=0.6104 | LPIPS=0.300632
+LOL-v2-real        | CLAHE           | N=100 | PSNR=11.5367 | SSIM=0.4228 | LPIPS=0.424304
+LOL-v2-real        | Multinex        | N=100 | PSNR=22.9520 | SSIM=0.8497 | LPIPS=0.178764
+LOL-v2-real        | Multinex-Nano   | N=100 | PSNR=19.6557 | SSIM=0.7836 | LPIPS=0.266208
+LOL-v2-synthetic   | Gamma           | N=100 | PSNR=16.6036 | SSIM=0.7862 | LPIPS=0.194226
+LOL-v2-synthetic   | CLAHE           | N=100 | PSNR=12.4534 | SSIM=0.5625 | LPIPS=0.360367
+LOL-v2-synthetic   | Multinex        | N=100 | PSNR=25.0398 | SSIM=0.9293 | LPIPS=0.068627
+LOL-v2-synthetic   | Multinex-Nano   | N=100 | PSNR=21.0537 | SSIM=0.8819 | LPIPS=0.143566
+Total evaluated images: 860
+All evaluations completed!

@@ -1,0 +1,8 @@
+Gamma | LOL-v1 | 15 images | DONE
+CLAHE | LOL-v1 | 15 images | DONE
+Gamma | LOL-v2-real | 100 images | DONE
+CLAHE | LOL-v2-real | 100 images | DONE
+Gamma | LOL-v2-synthetic | 100 images | DONE
+CLAHE | LOL-v2-synthetic | 100 images | DONE
+Total enhanced images: 430
+All baseline experiments completed!

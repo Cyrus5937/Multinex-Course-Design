@@ -1,0 +1,58 @@
+GPU: NVIDIA RTX PRO 6000 Blackwell Server Edition
+PyTorch: 2.8.0+cu128
+Input size: 400 x 600
+Batch size: 1
+Precision: FP32
+Warmup: 30
+Repeats: 100
+
+============================================================
+Testing: Multinex
+/root/autodl-tmp/multinex/basicsr/models/image_restoration_model.py:69: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.
+  self.amp_scaler = GradScaler(enabled=self.use_amp)
+Not using Automatic Mixed Precision
+self.C = 45
+self.C = 28
+self.C = 36
+self.C = 41
+self.C = 38
+self.C = 40
+self.C = 39
+self.C = 39
+self.C = 39
+self.C = 39
+Parameters: 44,620
+Parameters (K): 44.6200
+Weight size (KB): 279.1865
+GMACs: 9.297368
+Approx. GFLOPs: 18.594737
+Latency (ms): 34.1480
+Latency std (ms): 0.0450
+FPS: 29.2843
+Peak memory (MB): 424.5122
+
+============================================================
+Testing: Multinex-Nano
+Not using Automatic Mixed Precision
+self.C = 3
+self.C = 3
+self.C = 3
+self.C = 3
+self.C = 3
+self.C = 3
+self.C = 3
+self.C = 3
+self.C = 3
+self.C = 3
+Parameters: 696
+Parameters (K): 0.6960
+Weight size (KB): 19.8408
+GMACs: 0.159120
+Approx. GFLOPs: 0.318240
+Latency (ms): 0.7458
+Latency std (ms): 0.0177
+FPS: 1340.8340
+Peak memory (MB): 53.7583
+
+Saved: results/course_metrics/model_complexity.csv
+All complexity experiments completed!
